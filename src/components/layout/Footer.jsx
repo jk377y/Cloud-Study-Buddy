@@ -12,6 +12,7 @@ export default function Footer() {
         </a>{'  '}
         Include screenshot if possible.
       </p>
+      <p>Visit the project on <a href="https://github.com/jk377y/Cloud-Study-Buddy" target="_blank" rel="noopener noreferrer">GitHub</a></p>
     </footer>
   )
 }
