@@ -1,0 +1,73 @@
+/* report link */
+.report-trigger {
+  display: block;
+  margin: var(--space-2) 0 0 auto;
+  min-height: var(--tap-target);
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: var(--color-link);
+  font: inherit;
+  font-size: 0.9rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* report dialog */
+.report-dialog {
+  width: min(34rem, calc(100% - 2rem));
+  max-height: 90dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+}
+
+/* heading and close button */
+.report-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.report-heading .button {
+  min-width: var(--tap-target);
+  font-size: 1.5rem;
+  padding: 0;
+}
+
+/* issue type and description fields */
+.report-dialog label {
+  display: block;
+  margin-bottom: var(--space-1);
+  font-weight: 600;
+}
+
+.report-dialog select,
+.report-dialog textarea {
+  display: block;
+  width: 100%;
+  min-height: var(--tap-target);
+  margin-bottom: var(--space-3);
+  padding: var(--space-2);
+  border: 1px solid var(--color-text-muted);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+}
+
+.report-dialog textarea {
+  resize: vertical;
+}
+
+/* validation message */
+.report-dialog [role="alert"] {
+  color: var(--color-danger);
+}
+
+/* report placement during study */
+.study-session > .report-trigger {
+  color: var(--color-text-muted);
+}

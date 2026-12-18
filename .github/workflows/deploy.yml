@@ -1,0 +1,52 @@
+name: Deploy to GitHub Pages
+
+# run on pushes to main or start a deployment by hand
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# allow the workflow to read the code and publish to Pages
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# let the current deployment finish before starting another
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: npm
+
+      - run: npm ci
+
+      # check the question bank before building
+      - run: npm run validate
+
+      - run: npm run build
+
+      # pass the built site to the deploy job
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  # publish the checked build to GitHub Pages
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

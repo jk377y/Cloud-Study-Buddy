@@ -1,0 +1,90 @@
+/* default light colors */
+:root {
+  color-scheme: light;
+
+  --color-bg: #f2f3f3;
+  --color-surface: #ffffff;
+  --color-border: #d5dbdb;
+  --color-text: #16191f;
+  --color-text-muted: #545b64;
+  --color-link: #0972d3;
+  /* slightly darker so links on the grey page background stay above 4.5:1 */
+  --color-link-on-page: #0761b6;
+  --color-primary: #0972d3;
+  --color-primary-hover: #033160;
+  --color-on-primary: #ffffff;
+  --color-accent: #ec7211;
+  --color-header-bg: #232f3e;
+  --color-header-text: #ffffff;
+  --color-focus: #0972d3;
+  --color-danger: #c22d10;
+  --color-success: #027408;
+}
+
+/* follow the device theme until the student picks one */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+
+    --color-bg: #0f1b2a;
+    --color-surface: #192534;
+    --color-border: #414d5c;
+    --color-text: #e9ebed;
+    --color-text-muted: #9ba7b6;
+    --color-link: #539fe5;
+    --color-link-on-page: #539fe5;
+    --color-primary: #539fe5;
+    --color-primary-hover: #89bdee;
+    --color-on-primary: #0f1b2a;
+    --color-accent: #ff9900;
+    --color-header-bg: #161e2d;
+    --color-header-text: #ffffff;
+    --color-focus: #89bdee;
+  --color-danger: #ff7a66;
+  --color-success: #5fd068;
+  }
+}
+
+/* light theme */
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --color-bg: #f2f3f3;
+  --color-surface: #ffffff;
+  --color-border: #d5dbdb;
+  --color-text: #16191f;
+  --color-text-muted: #545b64;
+  --color-link: #0972d3;
+  --color-link-on-page: #0761b6;
+  --color-primary: #0972d3;
+  --color-primary-hover: #033160;
+  --color-on-primary: #ffffff;
+  --color-accent: #ec7211;
+  --color-header-bg: #232f3e;
+  --color-header-text: #ffffff;
+  --color-focus: #0972d3;
+  --color-danger: #c22d10;
+  --color-success: #027408;
+}
+
+/* dark theme */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --color-bg: #0f1b2a;
+  --color-surface: #192534;
+  --color-border: #414d5c;
+  --color-text: #e9ebed;
+  --color-text-muted: #9ba7b6;
+  --color-link: #539fe5;
+  --color-link-on-page: #539fe5;
+  --color-primary: #539fe5;
+  --color-primary-hover: #89bdee;
+  --color-on-primary: #0f1b2a;
+  --color-accent: #ff9900;
+  --color-header-bg: #161e2d;
+  --color-header-text: #ffffff;
+  --color-focus: #89bdee;
+  --color-danger: #ff7a66;
+  --color-success: #5fd068;
+}
