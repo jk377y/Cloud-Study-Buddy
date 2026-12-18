@@ -100,6 +100,12 @@ Your browser stores:
 
 Cloud Study Buddy does not require you to provide personal information to use its study features.
 
+### Website analytics
+
+Cloud Study Buddy uses [GoatCounter](https://www.goatcounter.com/) on **https://cloudstudybuddy.com** to count visits to `Home`, `Study`, `Test`, and `Progress`. The app sends only the page path and a random value that prevents browsers from caching the request.
+
+Analytics exclude question IDs, answers, scores, study history, URL query strings, and referring pages. As with other web requests, GoatCounter receives your IP address and browser headers. See [GoatCounter's privacy policy](https://www.goatcounter.com/help/privacy) for how it processes this information.
+
 ---
 
 ## **Reporting Question Issues**
